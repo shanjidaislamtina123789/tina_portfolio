@@ -1,12 +1,6 @@
 #  Personal Portfolio Website
 A modern, responsive, and full-stack portfolio website built using the MERN stack. This portfolio showcases my skills, projects, experience, and provides an admin dashboard to manage portfolio projects dynamically.
 
-## Live Demo
-**Frontend (Vercel):**
-https://your-vercel-link.vercel.app
-**Backend (Render):**
-https://your-render-link.onrender.com
-
 #  Features
 
 ## User Features
