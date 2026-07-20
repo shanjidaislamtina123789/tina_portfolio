@@ -30,20 +30,6 @@ function Home() {
   
             <div className="flex gap-5 mt-10">
   
-              <a
-                href="/projects"
-                className="bg-cyan-500 hover:bg-cyan-600 px-8 py-4 rounded-lg font-semibold duration-300"
-              >
-                View Projects
-              </a>
-  
-              <a
-                href="/cv.pdf"
-                className="border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white px-8 py-4 rounded-lg font-semibold duration-300"
-              >
-                Download CV
-              </a>
-  
             </div>
   
           </div>
